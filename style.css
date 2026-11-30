@@ -194,13 +194,6 @@ footer {
   border-radius: 10px;
 }
 
-/* キービジュアル */
-.keyvisual {
-  margin: 0 auto;
-  max-width: 640px;
-  padding: 16px 20px 0;
-  text-align: center;
-}
 .keyvisual img {
   width: 100%;
   height: auto;
@@ -223,4 +216,27 @@ footer {
   font-size: 12px;
   color: #8a7a80;
   margin-top: 6px;
+}
+
+/* PC向け（スマホ版はそのまま） */
+@media (min-width: 900px) {
+  main { max-width: 1080px; }
+  .hero h1 { font-size: 46px; }
+  .hero-date { font-size: 22px; }
+  .hero-label { font-size: 16px; }
+  .countdown { padding: 18px 52px; }
+  #countdown-days { font-size: 60px; }
+  .entries {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: stretch;
+  }
+  .entry {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .entry .button { margin-top: auto; align-self: flex-start; }
+  section h2 { font-size: 24px; }
 }
