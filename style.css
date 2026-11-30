@@ -87,6 +87,20 @@ section p { margin: 8px 0; }
 
 .note { font-size: 13px; color: #8a7a80; }
 
+/* 参加の入口カード */
+.entry {
+  border: 2px solid var(--pale-color);
+  border-radius: 12px;
+  padding: 4px 16px 12px;
+  margin: 14px 0;
+}
+.entry h3 { color: var(--main-color); margin-bottom: 2px; }
+.entry p { margin: 4px 0; }
+.entry .button { margin: 6px 0; padding: 9px 22px; }
+
+section ul { padding-left: 20px; margin: 8px 0; }
+section li { margin: 6px 0; }
+
 footer {
   text-align: center;
   font-size: 12px;
