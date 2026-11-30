@@ -24,6 +24,69 @@ body {
   color: #fff;
   text-align: center;
   padding: 48px 20px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ガーランド */
+.bunting {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 6px;
+}
+.bunting span {
+  width: 24px;
+  height: 28px;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  background: #fff;
+  opacity: .9;
+}
+.bunting span:nth-child(3n+1) { background: var(--pale-color); }
+.bunting span:nth-child(3n+2) { background: #ffe3f1; }
+.bunting span:nth-child(odd) { transform: rotate(4deg); }
+.bunting span:nth-child(even) { transform: rotate(-4deg); }
+
+/* キラキラ */
+.sparkle {
+  position: absolute;
+  background: #fff;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  animation: twinkle 1.8s ease-in-out infinite alternate;
+  opacity: .7;
+}
+@keyframes twinkle {
+  from { transform: scale(.6) rotate(0deg); opacity: .3; }
+  to { transform: scale(1.15) rotate(20deg); opacity: 1; }
+}
+
+/* 風船 */
+.balloon {
+  position: absolute;
+  width: 44px;
+  height: 56px;
+  border-radius: 50% 50% 50% 50% / 55% 55% 45% 45%;
+  opacity: .55;
+  animation: float 3.5s ease-in-out infinite alternate;
+}
+.balloon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 7px solid inherit;
+}
+.balloon-left { background: #fff; left: 5%; top: 150px; }
+.balloon-right { background: var(--pale-color); right: 5%; top: 110px; animation-delay: .8s; }
+@keyframes float {
+  from { transform: translateY(0) rotate(-3deg); }
+  to { transform: translateY(-12px) rotate(3deg); }
 }
 
 .hero-label { font-size: 14px; margin: 0 0 8px; }
@@ -70,6 +133,12 @@ section h2 {
   border-left: 6px solid var(--main-color);
   padding-left: 10px;
 }
+section h2::after {
+  content: "✦";
+  color: var(--accent-color);
+  margin-left: 8px;
+  font-size: 15px;
+}
 section h3 { font-size: 16px; margin-bottom: 4px; }
 section p { margin: 8px 0; }
 
@@ -93,6 +162,7 @@ section p { margin: 8px 0; }
   border-radius: 12px;
   padding: 4px 16px 12px;
   margin: 14px 0;
+  box-shadow: 0 3px 10px rgba(204, 127, 199, .18);
 }
 .entry h3 { color: var(--main-color); margin-bottom: 2px; }
 .entry p { margin: 4px 0; }
