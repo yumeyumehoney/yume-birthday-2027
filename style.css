@@ -193,3 +193,34 @@ footer {
   border: 0;
   border-radius: 10px;
 }
+
+/* キービジュアル */
+.keyvisual {
+  margin: 0 auto;
+  max-width: 640px;
+  padding: 16px 20px 0;
+  text-align: center;
+}
+.keyvisual img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(204, 127, 199, .25);
+  display: block;
+}
+.kv-placeholder {
+  aspect-ratio: 16 / 9;
+  background: #fff;
+  border: 2px dashed var(--accent-color);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-color);
+  font-weight: bold;
+}
+.keyvisual figcaption {
+  font-size: 12px;
+  color: #8a7a80;
+  margin-top: 6px;
+}
