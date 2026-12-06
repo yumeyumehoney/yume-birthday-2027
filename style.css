@@ -80,10 +80,21 @@ body {
   transform: translateX(-50%);
   border-left: 5px solid transparent;
   border-right: 5px solid transparent;
-  border-bottom: 7px solid inherit;
+  border-bottom: 7px solid #fff;
+}
+.balloon::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 7px);
+  transform: translateX(-50%);
+  width: 12px;
+  height: 56px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='56' viewBox='0 0 12 56'%3E%3Cpath d='M6 0 C 10 10, 2 19, 6 28 C 10 37, 2 46, 6 56' fill='none' stroke='%23ffffff' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat center top;
 }
 .balloon-left { background: #fff; left: 5%; top: 150px; }
 .balloon-right { background: var(--pale-color); right: 5%; top: 110px; animation-delay: .8s; }
+.balloon-right::after { border-bottom-color: var(--pale-color); }
 @keyframes float {
   from { transform: translateY(0) rotate(-3deg); }
   to { transform: translateY(-12px) rotate(3deg); }
