@@ -251,3 +251,6 @@ footer {
   .entry .button { margin-top: auto; align-self: flex-start; }
   section h2 { font-size: 24px; }
 }
+
+.samples { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 4px; }
+.samples img { width: 100%; display: block; border-radius: 12px; box-shadow: 0 2px 8px rgba(120, 60, 140, .18); }
